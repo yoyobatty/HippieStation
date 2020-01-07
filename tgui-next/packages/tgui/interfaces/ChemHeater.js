@@ -36,7 +36,7 @@ export const ChemHeater = props => {
               value={round(targetTemp)}
               minValue={0}
               maxValue={1000}
-              onDrag={(e, value) => act('temperature', {
+              onDrag={(e, value) => act('i', {
                 target: value,
               })} />
           </LabeledList.Item>
